@@ -1,4 +1,4 @@
-package com.company.BuilderPatternJava;
+package report;
 
 public enum ReportFormat {
     PDF("PDF"),
